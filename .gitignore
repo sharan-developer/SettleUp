@@ -1,0 +1,11 @@
+.env
+.local/
+jdk.zip
+jdk*/
+amazon-corretto*/
+*.log
+node_modules/
+dist/
+target/
+.idea/
+*.png
