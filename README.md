@@ -3,7 +3,7 @@
 SettleUp tracks shared costs in Indian rupees. Group members can split bills, see balances, simplify debts and record repayments. A payment entry is a record of a transfer the parties already made. The app has no bank or UPI integration.
 
 ## Open the local demo,
-
+km k
 Visit [SettleUp](http://localhost:5173) and select **Try Demo**. The seeded login is `arjun@settleup.test` with password `GoaDemo!2026`. This shared account is for synthetic data only. Its changes persist in MySQL. Demo seeding runs only with the demo profile and an empty users table. The landing dashboard is a fixed snapshot exported from the seeded MySQL API. Authenticated screens load live data.
 
 [Swagger UI](http://localhost:8080/swagger-ui/index.html) and [OpenAPI JSON](http://localhost:8080/v3/api-docs) are served by Spring Boot.
